@@ -16,7 +16,7 @@ First-person from the owner, Klodian. Conversational and personal rather than co
 Phone: (587) 225-3419 — include directly in the caption on every post.
 
 ### Hashtag Bank
-#yycconstruction #calgaryconstruction #calgaryhomes #calgaryrenovations #yychomes #albertaconstruction #calgarybuilder #yycrenovations #calgaryconstructionco #yycbusiness #calgarycontractor #albertahomes
+#yycconstruction #calgaryconstruction #calgaryhomes #calgaryrenovations #yychomes #albertaconstruction #calgarybuilder #yycrenovations #calgaryconstructionco #yycbusiness #calgarycontractor #albertahomes #insuranceclaims #calgaryroofing #homeimprovement #yycsmallbusiness #airdrieconstruction #cochranealberta
 
 ### Post Types
 - **project-showcase** — finished or in-progress job site photography. Needs graphic: no (photo + caption is enough; authentic job-site photo carries the post).
