@@ -57,7 +57,7 @@ Needs: which page, a topic, and optionally a photo. The page must already be onb
 
 5. **Build the graphic, if this post-type needs one.** Use the Canva MCP tools to fill the page's template for this post-type (logo, caption text or headline, photo) and export the result. If `config.md` shows no template ID for this post-type yet, tell the user and offer to create one now (repeat onboarding step 4 for just this post-type) rather than skipping the graphic silently.
 
-6. **Validate before output.** Run `python scripts/validate_caption.py` logic against the drafted caption and hashtag list (hashtags not in the caption body, CTA present if `config.md` requires one, hashtag count 10-12). Fix the caption if anything fails rather than presenting a known-bad draft.
+6. **Validate before output.** Call `validate_caption()` and `validate_hashtags()` from `scripts/validate_caption.py` against the drafted caption and hashtag list — `validate_caption` checks hashtags aren't in the caption body and that the required CTA is present (if `config.md` requires one); `validate_hashtags` checks the hashtag count is 10-12. Fix the caption if either returns `passed=False` rather than presenting a known-bad draft.
 
 7. **Output:**
    - Caption text
