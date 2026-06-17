@@ -1,6 +1,8 @@
 import re
 from dataclasses import dataclass, field
 
+HASHTAG_PATTERN = re.compile(r"(?<!\w)#(?![0-9A-Fa-f]{6}\b)\w+")
+
 
 @dataclass
 class ValidationResult:
@@ -11,7 +13,7 @@ class ValidationResult:
 def validate_caption(caption: str, required_cta: str | None) -> ValidationResult:
     errors = []
 
-    if re.search(r"#\w+", caption):
+    if HASHTAG_PATTERN.search(caption):
         errors.append("hashtags in caption body: move them to the first comment")
 
     if required_cta and required_cta not in caption:

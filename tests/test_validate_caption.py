@@ -36,3 +36,17 @@ def test_hashtag_list_length_between_10_and_12():
     result = validate_hashtags(["#a", "#b", "#c"])
     assert result.passed is False
     assert "expected 10-12 hashtags" in result.errors[0]
+
+
+def test_passes_caption_mentioning_hex_color_code():
+    caption = "Our signature orange #E87722 ties every project together."
+    result = validate_caption(caption, required_cta=None)
+    assert result.passed is True
+    assert result.errors == []
+
+
+def test_passes_caption_with_url_fragment():
+    caption = "See our work at https://example.com/gallery#kitchen-reno"
+    result = validate_caption(caption, required_cta=None)
+    assert result.passed is True
+    assert result.errors == []
