@@ -18,3 +18,24 @@ Each page has its own folder under `pages/<slug>/`:
 - `examples/` — sample past posts, present only for pages that already have some posting history.
 
 Two workflows follow: **Onboarding** (first time setting up a page) and **Generate Post** (day-to-day use). Jump to whichever applies.
+
+## Onboarding a New Page
+
+Run this once per page, before ever generating a post for it. Needs: the page's Facebook URL, its website URL, and optionally a written instructions doc or sample posts the user already has.
+
+1. **Fetch the website.** Use WebFetch on the website URL (and its About/Gallery/Reviews pages if linked) to extract:
+   - Brand colors and fonts (check CSS, logo, hero sections)
+   - Logo image URL
+   - Work-sample / gallery images
+   - Testimonials or review text
+   - Voice cues from existing copy (About page, taglines)
+
+   If the site is JS-heavy or the fetch returns nothing usable, say so explicitly and ask the user to paste or upload brand assets and photos manually. Do not guess colors or fonts from a blank result.
+
+2. **Fetch the Facebook page** best-effort. FB pages are frequently login-walled — treat anything you get as a bonus signal for voice/post-history, not a requirement. Don't block onboarding on this step failing.
+
+3. **Draft `pages/<slug>/config.md`** following `references/config-schema.md`, filled with what was actually found in steps 1-2 plus anything the user supplied. Show the draft to the user for review/edit before treating it as final — do not silently save unreviewed guesses about voice or CTA.
+
+4. **Build Canva brand template(s)** for each post-type identified in the config that needs a graphic. Use the Canva MCP tools: search existing brand templates first (`search-brand-templates`); only create a new draft (`create-brand-template-draft`) if nothing fits. Use the brand colors/fonts/logo extracted in step 1. Record the resulting template ID(s) back into `config.md`.
+
+5. **Cache usable website images** into `pages/<slug>/assets/` (download the gallery/work-sample/logo images found in step 1) so generate-post can reuse them later without re-fetching the site every time.
