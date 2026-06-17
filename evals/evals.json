@@ -9,7 +9,7 @@
     },
     {
       "id": 2,
-      "prompt": "We just hit 75 Google reviews for HKS Construction, want to celebrate it like the 50+ reviews graphic we did before.",
+      "prompt": "We just hit 75 Google reviews for HKS Construction — want to do a review-highlight post celebrating it, similar to what other contractors do for review milestones.",
       "expected_output": "Identifies this as a review-highlight post, notices config.md has no Canva template ID yet for review-highlight, tells the user and offers to create one rather than silently skipping the graphic.",
       "files": []
     }
