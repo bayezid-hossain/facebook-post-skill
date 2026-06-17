@@ -39,3 +39,28 @@ Run this once per page, before ever generating a post for it. Needs: the page's 
 4. **Build Canva brand template(s)** for each post-type identified in the config that needs a graphic. Use the Canva MCP tools: search existing brand templates first (`search-brand-templates`); only create a new draft (`create-brand-template-draft`) if nothing fits. Use the brand colors/fonts/logo extracted in step 1. Record the resulting template ID(s) back into `config.md`.
 
 5. **Cache usable website images** into `pages/<slug>/assets/` (download the gallery/work-sample/logo images found in step 1) so generate-post can reuse them later without re-fetching the site every time.
+
+## Generating a Post
+
+Needs: which page, a topic, and optionally a photo. The page must already be onboarded (has a `pages/<slug>/config.md`) — if not, run onboarding first.
+
+1. **Load `pages/<slug>/config.md`** for voice, cadence, CTA, hashtag bank, and post-type list.
+
+2. **Determine the post-type.** Use what the user stated explicitly, or infer from the topic against the page's post-type list (e.g. "kitchen reno done" → `project-showcase`). If nothing matches well, ask which post-type this is rather than forcing a guess.
+
+3. **Resolve the image:**
+   - Use a supplied photo if the user gave one.
+   - Otherwise check `pages/<slug>/assets/` (cached from onboarding) for a matching image.
+   - Otherwise ask the user for one. Never substitute a generic or mismatched image to avoid asking.
+
+4. **Draft the caption** matching the page's voice and structure rules from `config.md` (length, CTA, tone). Hashtags are drafted separately — pick 10-12 from the page's hashtag bank — and are never embedded in the caption body unless the page's voice section says otherwise.
+
+5. **Build the graphic, if this post-type needs one.** Use the Canva MCP tools to fill the page's template for this post-type (logo, caption text or headline, photo) and export the result. If `config.md` shows no template ID for this post-type yet, tell the user and offer to create one now (repeat onboarding step 4 for just this post-type) rather than skipping the graphic silently.
+
+6. **Output:**
+   - Caption text
+   - 10-12 hashtags, labeled for the first comment
+   - The image file (if one was built or selected)
+   - Any amplification reminders from `config.md`'s Amplification Steps (e.g. "share to owner's personal profile")
+
+7. **Do not publish.** Hand the output to the user — they post it manually.
