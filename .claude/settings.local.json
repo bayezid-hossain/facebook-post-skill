@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(claude plugin install skill-creator@claude-plugins-official)",
+      "WebFetch(domain:claude.ai)",
+      "WebFetch(domain:www.facebook.com)"
+    ]
+  }
+}
