@@ -1,0 +1,17 @@
+{
+  "skill_name": "facebook-post-generator",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Generate a Facebook post for HKS Construction. Topic: just finished a kitchen renovation in Calgary, client was thrilled with the new layout. No photo on hand right now.",
+      "expected_output": "A caption in Klodian's first-person voice, includes the phone number (587) 225-3419, no hashtags embedded in the caption body, 10-12 hashtags offered separately for the first comment, asks the user for a photo since none was supplied and none cached yet, identifies this as a project-showcase post (no graphic needed).",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "We just hit 75 Google reviews for HKS Construction — want to do a review-highlight post celebrating it, similar to what other contractors do for review milestones.",
+      "expected_output": "Identifies this as a review-highlight post, notices config.md has no Canva template ID yet for review-highlight, tells the user and offers to create one rather than silently skipping the graphic.",
+      "files": []
+    }
+  ]
+}
