@@ -1,6 +1,7 @@
 ---
 name: facebook-post-generator
 description: Generates on-brand Facebook captions and, when the page's post-type calls for one, a finished Canva graphic, for a page manager running multiple Facebook pages across different industries. Use this whenever the user asks to draft, write, or create a Facebook post or caption for one of their pages, asks to "onboard" or "set up" a new Facebook page for posting, or mentions generating content for a Facebook page by name. Also use when the user supplies a photo and a topic and wants a ready-to-post caption + hashtags, or wants a recurring graphic (e.g. a review-milestone or project-showcase graphic) built from a page's brand template.
+argument-hint: "[page-name] [topic, or 'onboard' + website/FB links]"
 ---
 
 # Facebook Post Generator
